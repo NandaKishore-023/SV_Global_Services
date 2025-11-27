@@ -1,0 +1,409 @@
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>SV Global - Cloud, Linux & AIML Course</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+        <style>
+            .navbar {
+                padding-top: 0.24rem !important;
+                padding-bottom: 0.24rem !important;
+            }
+            .navbar-nav .nav-link {
+                transition: transform 0.3s ease, color 0.3s ease;
+                font-size: 1.25rem;       /* nav links font size */
+            }
+            .navbar-nav .nav-link:hover {
+                transform: scale(1.1);
+                color: #f8d210 !important;
+            }
+            .navbar-brand {
+                font-weight: bold;
+                font-size: 1.792rem;      /* brand font size reduced by 20% */
+                background: linear-gradient(270deg, red, white, red);
+                background-size: 400% 100%;
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                animation: flow 5s linear infinite;
+            }
+            @keyframes flow {
+                0% { background-position: 0% 50%; }
+                100% { background-position: 100% 50%; }
+            }
+            .subject-card {
+                transition: transform 0.3s;
+                border-radius: 15px;
+                box-shadow: 0 0 15px rgba(0,0,0,0.2);
+                overflow: hidden;
+            }
+            .subject-card:hover {
+                transform: scale(1.05);
+            }
+            .subject-card img {
+                height: 200px;
+                object-fit: cover;
+            }
+            .login-card {
+                max-width: 500px;
+                margin: auto;
+                padding: 2rem;
+                box-shadow: 0 0 10px rgba(0,0,0,0.2);
+                border-radius: 15px;
+                background-color: #ffffff;
+            }
+            .carousel-item img {
+                height: 500px;
+                object-fit: cover;
+                border-radius: 10px;
+            }
+
+            
+        .navbar-toggler{
+            border-width: 2px;
+            margin-top: 5px;
+        }
+        .navbar-toggler:focus{
+           
+            box-shadow: none;
+            
+        }
+
+        @media (max-width: 991.98px) {
+            .navbar {
+                /* flex-direction: column; */
+                align-items: flex-start;
+                height: auto;
+                width: auto;
+            }
+
+
+            .navbar-collapse {
+                width: 100% !important;
+                margin-top: 0.5rem;
+            }
+
+            .navbar-nav {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            .navbar-nav .nav-link {
+                font-size: 1rem;
+                /* Slightly smaller on mobile */
+                padding: 0.5rem 0 !important;
+            }
+
+            .navbar-nav .nav-link:hover {
+                transform: scale(1.0);
+            }
+        }
+        
+        @media (min-width: 300px) and (max-width: 991.98px){
+            .navbar-nav .nav-link {
+            /* transition: transform 0.3s ease, color 0.3s ease; */
+            font-size: 1.8rem;
+            /* nav links font size */
+        }
+
+        .nav-item{
+            height: 75px;
+            padding-left: 20px;
+        }
+        }
+        </style>
+    </head>
+    <body class="bg-light">
+        <div style="background-color:#fff3f3; padding:8px;">
+                <marquee behavior="scroll" direction="left" scrollamount="6" style="color:red; font-weight:bold;">
+                        Your viva results will be published soon on this website
+                </marquee>
+        </div>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-3">
+                <a class="navbar-brand" href="index.html">SV Global Services</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ms-auto">
+                                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                                <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+                                <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+                                <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                                <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                        </ul>
+                </div>
+        </nav>
+        <div class="container mt-4">
+    <style>
+      .linux-hero{border-radius:18px;overflow:hidden;color:#fff;background:linear-gradient(135deg,#0f172a,#0b3b6f);} 
+      .linux-hero h1{font-weight:800}
+      .toc-sticky{position:sticky;top:84px}
+      .widget{border-radius:16px;border:1px solid rgba(0,0,0,.08);box-shadow:0 10px 30px rgba(2,6,23,.08)}
+      .cmd-chip{display:inline-block;padding:.2rem .5rem;border:1px solid rgba(0,0,0,.12);border-radius:8px;font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}
+      pre{background:#0b1220;color:#e5e7eb;padding:12px;border-radius:10px;overflow:auto}
+      .section-card{border-radius:14px;overflow:hidden;border:1px solid rgba(0,0,0,.08);box-shadow:0 8px 24px rgba(2,6,23,.06)}
+      .hit{animation:flash 1.4s ease 1}
+      @keyframes flash{0%{box-shadow:0 0 0 0 rgba(14,165,233,0)}20%{box-shadow:0 0 0 8px rgba(14,165,233,.35)}100%{box-shadow:0 0 0 0 rgba(14,165,233,0)}}
+      .badge{padding:.25rem .5rem;border:1px solid rgba(0,0,0,.1);border-radius:.5rem;background:#f6f7fb}
+
+      /* NEW: small helper so the widget sits nicely inside the hero */
+      .hero-widget{max-width:860px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25)}
+      .hero-widget .input-group-text{background:rgba(0,0,0,.25);color:#fff;border:none}
+      .hero-widget .form-control{background:rgba(255,255,255,.15);color:#fff;border:none}
+      .hero-widget .form-control::placeholder{color:rgba(255,255,255,.75)}
+      .hero-widget .btn{border:none}
+    </style>
+
+    <div class="linux-hero p-4 p-md-5 mb-4">
+      <h1 class="mb-3"><i class="fa fa-terminal me-2"></i>Linux Fundamentals</h1>
+      <div class="opacity-75 mb-3">Full module list on the left • <b>Smart Command Widget</b> above • Topics below.</div>
+
+      <!-- MOVED: BitGate widget now lives in the hero -->
+      <div class="widget hero-widget p-3 rounded-3">
+        <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+          <i class="fa fa-lightbulb"></i>
+          <strong class="me-2">Linux Command Knowledge Widget</strong>
+          <span class="opacity-75">Type a Linux command, hit <b>Run</b>.</span>
+        </div>
+        <div class="input-group mb-2">
+          <span class="input-group-text"><i class="fa fa-terminal"></i></span>
+          <input id="cmdInput" class="form-control" placeholder="e.g., ls -la /var/log or systemctl status ssh">
+          <button id="btnRun" class="btn btn-primary" type="button"><i class="fa fa-play"></i> Run</button>
+        </div>
+        <div id="cmdResult" class="p-3 border rounded bg-white text-dark" style="min-height: 96px;"></div>
+        <div class="mt-2 small opacity-75">Safe <span class="badge">sandbox</span>: explanation only; nothing executes on your server.</div>
+      </div>
+      <!-- /BitGate -->
+    </div>
+
+    <div class="row g-4">
+      <!-- LEFT: ALL MODULES (unchanged) -->
+      <aside class="col-lg-4">
+        <div class="toc-sticky">
+          <div class="list-group" id="linuxToc">
+            <a class="list-group-item list-group-item-action active" href="linux.html#intro">Introduction</a>
+            <a class="list-group-item list-group-item-action" href="linux.html#fs">Filesystem Basics</a>
+            <a class="list-group-item list-group-item-action" href="linux.html#users">Users & Groups</a>
+            <a class="list-group-item list-group-item-action" href="linux.html#perms">Permissions & Ownership</a>
+            <a class="list-group-item list-group-item-action" href="linux.html#proc">Processes & Services</a>
+            <a class="list-group-item list-group-item-action" href="linux.html#pkg">Package Management</a>
+            <a class="list-group-item list-group-item-action" href="linux.html#net">Networking</a>
+            <a class="list-group-item list-group-item-action" href="linux.html#storage">Disks, Partitions & LVM</a>
+            <a class="list-group-item list-group-item-action" href="linux.html#systemd">Boot & systemd</a>
+            <a class="list-group-item list-group-item-action" href="linux.html#logs">Logs & Monitoring</a>
+            <a class="list-group-item list-group-item-action" href="linux.html#shell">Shell Scripting & Cron</a>
+            <a class="list-group-item list-group-item-action" href="linux.html#sec">Security & Firewalls (UFW/iptables)</a>
+            <a class="list-group-item list-group-item-action" href="linux.html#mac">SELinux/AppArmor</a>
+            <a class="list-group-item list-group-item-action" href="linux.html#ssh">SSH & Remote Access</a>
+            <a class="list-group-item list-group-item-action" href="linux.html#kernel">Kernel & Modules</a>
+            <a class="list-group-item list-group-item-action" href="linux.html#containers">Containers (Docker/Podman)</a>
+            <a class="list-group-item list-group-item-action" href="linux.html#trouble">Troubleshooting & Rescue</a>
+            <a class="list-group-item list-group-item-action" href="linux.html#perf">Performance Tuning</a>
+            <a class="list-group-item list-group-item-action" href="linux.html#tools">Filesystem Tools (fdisk, mkfs, fsck)</a>
+            <a class="list-group-item list-group-item-action" href="linux.html#editors">Editors (vim/nano)</a>
+            <a class="list-group-item list-group-item-action" href="linux.html#archive">Archives & Compression</a>
+            <a class="list-group-item list-group-item-action" href="linux.html#text">Text Processing (grep/sed/awk)</a>
+            <a class="list-group-item list-group-item-action" href="linux.html#regex">Regular Expressions</a>
+            <a class="list-group-item list-group-item-action" href="linux.html#env">Environment & Dotfiles</a>
+            <a class="list-group-item list-group-item-action" href="linux.html#git">Git Basics</a>
+            <a class="list-group-item list-group-item-action" href="linux.html#sysinfo">System Info & Hardware</a>
+            <a class="list-group-item list-group-item-action" href="linux.html#time">Time, NTP/chrony</a>
+            <a class="list-group-item list-group-item-action" href="linux.html#dns">DNS Tools (dig, host)</a>
+            <a class="list-group-item list-group-item-action" href="linux.html#http">HTTP Tools (curl, wget)</a>
+          </div>
+        </div>
+      </aside>
+
+      <!-- RIGHT: SECTION CONTENT ONLY (widget removed from here) -->
+      <section class="col-lg-8">
+        <div id="intro" class="card section-card mb-4"><div class="card-header"><i class="fa fa-circle-info me-2"></i>Introduction</div><div class="card-body">Linux is a multiuser, multitasking UNIX-like OS. Learn the shell, the filesystem tree, permissions, and how to manage services and networking.</div></div>
+        <div id="fs" class="card section-card mb-4"><div class="card-header">Filesystem Basics</div><div class="card-body"><div class="cmd-chip">/ (root)</div> <div class="cmd-chip">/home</div> <div class="cmd-chip">/etc</div> <div class="cmd-chip">/var</div> <div class="cmd-chip">/usr</div><pre>ls -la  # list with details
+pwd    # print working dir
+cd /etc; tree -L 1</pre></div></div>
+        <div id="users" class="card section-card mb-4"><div class="card-header">Users & Groups</div><div class="card-body"><pre>id
+useradd -m dev; passwd dev
+usermod -aG sudo dev
+getent group sudo</pre></div></div>
+        <div id="perms" class="card section-card mb-4"><div class="card-body"><div class="card-header">Permissions & Ownership</div><pre>chmod 640 file
+chown user:group file
+umask 027
+setfacl -m u:dev:rwx project</pre></div></div>
+        <div id="proc" class="card section-card mb-4"><div class="card-header">Processes & Services</div><div class="card-body"><pre>ps aux | head
+top
+systemctl status nginx
+systemctl enable --now nginx</pre></div></div>
+        <div id="pkg" class="card section-card mb-4"><div class="card-header">Package Management</div><div class="card-body"><pre>apt update && apt install -y htop
+yum install -y httpd
+apt-cache policy nginx</pre></div></div>
+        <div id="net" class="card section-card mb-4"><div class="card-header">Networking</div><div class="card-body"><pre>ip a
+ip r
+ss -lntp
+ping -c 3 8.8.8.8</pre></div></div>
+        <div id="storage" class="card section-card mb-4"><div class="card-header">Disks, Partitions & LVM</div><div class="card-body"><div class="card-body"><pre>lsblk
+fdisk -l
+pvcreate /dev/xvdf; vgcreate vg0 /dev/xvdf; lvcreate -n data -L 10G vg0
+mkfs.ext4 /dev/vg0/data && mount /dev/vg0/data /data</pre></div></div>
+        <div id="systemd" class="card section-card mb-4"><div class="card-header">Boot & systemd</div><div class="card-body"><pre>systemctl list-units --type=service
+systemctl get-default
+journalctl -b -1</pre></div></div>
+        <div id="logs" class="card section-card mb-4"><div class="card-header">Logs & Monitoring</div><div class="card-body"><pre>journalctl -u ssh --since "1 hour ago"
+dmesg | tail
+vmstat 1</pre></div></div>
+        <div id="shell" class="card section-card mb-4"><div class="card-header">Shell Scripting & Cron</div><div class="card-body"><div class="card-body"><pre>crontab -e
+for f in *.log; do echo "$f"; done
+$(date +%F)</pre></div></div>
+        <div id="sec" class="card section-card mb-4"><div class="card-header">Security & Firewalls</div><div class="card-body"><pre>ufw allow OpenSSH && ufw enable
+iptables -L -n
+firewall-cmd --add-service=http --permanent && firewall-cmd --reload</pre></div></div>
+        <div id="mac" class="card section-card mb-4"><div class="card-header">SELinux/AppArmor</div><div class="card-body"><pre>getenforce
+setenforce 0  # temp permissive
+aa-status</pre></div></div>
+        <div id="ssh" class="card section-card mb-4"><div class="card-header">SSH & Remote Access</div><div class="card-body"><pre>ssh -i key.pem user@host
+sshd -t
+sudo systemctl restart ssh</pre></div></div>
+        <div id="kernel" class="card section-card mb-4"><div class="card-header">Kernel & Modules</div><div class="card-body"><pre>uname -a
+lsmod | head
+modprobe br_netfilter</pre></div></div>
+        <div id="containers" class="card section-card mb-4"><div class="card-header">Containers</div><div class="card-body"><div class="card-body"><pre>docker ps
+podman ps
+docker run -it --rm alpine sh</pre></div></div>
+        <div id="trouble" class="card section-card mb-4"><div class="card-header">Troubleshooting & Rescue</div><div class="card-body"><pre>journalctl -xe
+systemctl --failed
+rescue.target</pre></div></div>
+        <div id="perf" class="card section-card mb-4"><div class="card-header">Performance Tuning</div><div class="card-body"><pre>top / htop / iostat / sar
+sysctl -a | grep net.core.somaxconn</pre></div></div>
+        <div id="tools" class="card section-card mb-4"><div class="card-header">Filesystem Tools</div><div class="card-body"><pre>fdisk /dev/xvdf
+mkfs.ext4 /dev/xvdf1
+fsck -f /dev/xvdf1</pre></div></div>
+        <div id="editors" class="card section-card mb-4"><div class="card-header">Editors</div><div class="card-body"><pre>nano file.txt
+vim file.txt</pre></div></div>
+        <div id="archive" class="card section-card mb-4"><div class="card-header">Archives & Compression</div><div class="card-body"><pre>tar -czf site.tgz /var/www
+zip -r site.zip /var/www
+rsync -avz src/ dest/</pre></div></div>
+        <div id="text" class="card section-card mb-4"><div class="card-header">Text Processing</div><div class="card-body"><pre>grep -R "pattern" /var/log
+sed -n '1,10p' file
+awk -F: '{print $1}' /etc/passwd</pre></div></div>
+        <div id="regex" class="card section-card mb-4"><div class="card-header">Regular Expressions</div><div class="card-body"><pre>grep -E "^eth[0-9]+$" <<< "eth0"</pre></div></div>
+        <div id="env" class="card section-card mb-4"><div class="card-header">Environment & Dotfiles</div><div class="card-body"><pre>echo "export PATH="$HOME/bin:$PATH"" >> ~/.bashrc && source ~/.bashrc
+printenv | sort | less</pre></div></div>
+        <div id="git" class="card section-card mb-4"><div class="card-header">Git Basics</div><div class="card-body"><pre>git init && git add . && git commit -m "init"
+git log --oneline --graph --decorate</pre></div></div>
+        <div id="sysinfo" class="card section-card mb-4"><div class="card-header">System Info & Hardware</div><div class="card-body"><pre>lsb_release -a || cat /etc/os-release
+lscpu; free -h; lsblk</pre></div></div>
+        <div id="time" class="card section-card mb-4"><div class="card-header">Time & NTP/chrony</div><div class="card-body"><pre>timedatectl
+systemctl status chronyd || systemctl status systemd-timesyncd</pre></div></div>
+        <div id="dns" class="card section-card mb-4"><div class="card-header">DNS Tools</div><div class="card-body"><pre>dig +short A example.com
+host example.com</pre></div></div>
+        <div id="http" class="card section-card mb-5"><div class="card-header">HTTP Tools</div><div class="card-body"><pre>curl -I https://example.com
+wget -O /dev/null -S https://example.com</pre></div></div>
+      </section>
+    </div>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function(){
+      const cmdInput = document.getElementById('cmdInput');
+      const btnRun   = document.getElementById('btnRun');
+      const cmdResult= document.getElementById('cmdResult');
+      if(!cmdInput || !btnRun || !cmdResult){ console.warn('Linux widget: missing DOM nodes.'); return; }
+
+      // (Same BitGate JS dictionary & patterns as your current version)
+      const COMMAND_USECASE = {
+        "ls":"List directory contents.","cd":"Change the current working directory.","pwd":"Print the current working directory.",
+        "echo":"Print arguments to standard output.","printf":"Format and print data.","clear":"Clear the terminal screen.",
+        "cat":"Print file contents to stdout.","less":"View file contents one screen at a time.","head":"Show first lines of files.",
+        "tail":"Show last lines of files; -f to follow.","sed":"Stream editor for substitutions/filters.",
+        "awk":"Pattern scanning and processing language.","grep":"Search text using regular expressions.",
+        "cut":"Select sections from lines.","sort":"Sort lines of text files.","uniq":"Report or filter duplicate lines.",
+        "tee":"Copy stdin to stdout and files.","wc":"Count lines, words, bytes.","diff":"Show line differences between files.",
+        "touch":"Create empty files or update timestamps.","mkdir":"Create directories.","rmdir":"Remove empty directories.",
+        "cp":"Copy files or directories.","mv":"Move or rename files/dirs.","rm":"Remove files or directories.",
+        "rsync":"Efficient file sync and transfer.","tar":"Archive files (tarballs).","gzip":"Compress files with gzip.",
+        "unzip":"Extract ZIP archives.","chmod":"Change permission bits.","chown":"Change file owner/group.","umask":"Set default permission mask.",
+        "id":"Print user/group IDs.","whoami":"Print effective username.","useradd":"Create a new user.","usermod":"Modify a user account.",
+        "sudo":"Run a command as another user (root).","ps":"Process snapshot.","top":"Interactive process viewer.","kill":"Send signals to processes.",
+        "systemctl":"Control and query systemd.","journalctl":"Query systemd journal logs.",
+        "ip":"Show/manipulate network, routes, links.","ss":"Socket statistics (netstat replacement).","ping":"Send ICMP echo requests.",
+        "dig":"DNS lookup utility.","curl":"Transfer data to/from URLs.","wget":"Non-interactive network downloader.",
+        "ssh":"OpenSSH remote login.","scp":"Secure copy over SSH.","sftp":"Interactive file transfer over SSH.",
+        "lsblk":"List block devices.","mount":"Mount a filesystem.","umount":"Unmount a filesystem.","df":"Report filesystem disk space usage.","du":"Estimate file/directory space usage.",
+        "mkfs.ext4":"Create an ext4 filesystem.","fsck":"Check/repair a filesystem.","fdisk":"Partition editor.","parted":"Modern partition tool.",
+        "pvcreate":"Initialize a physical volume for LVM.","vgcreate":"Create a volume group.","lvcreate":"Create a logical volume.",
+        "apt":"APT package manager.","yum":"RPM-based package manager.","dnf":"Modern RPM package manager.","rpm":"RPM package manager.",
+        "ufw":"Uncomplicated Firewall frontend.","iptables":"Legacy packet filter and NAT.","firewall-cmd":"firewalld CLI.",
+        "getenforce":"Get SELinux status.","setenforce":"Set SELinux mode.",
+        "uname":"Print system/kernel info.","lscpu":"Display CPU info.","free":"Show memory usage.",
+        "vmstat":"Report performance stats.","dmesg":"Kernel ring buffer messages.","lsmod":"List loaded kernel modules.","modprobe":"Load/unload modules.",
+        "nano":"Simple terminal text editor.","vim":"Vi IMproved text editor.","git":"Distributed version control.",
+        "docker":"Manage Docker containers/images.","podman":"Daemonless OCI containers.","kubectl":"Control Kubernetes clusters.",
+        "aws":"AWS CLI for AWS services.","terraform":"Infrastructure as code."
+      };
+
+      const PATTERNS = [
+        {re:/^mkfs\.(\w+)/, msg:(m)=>"Create a "+m[1].toUpperCase()+" filesystem on a block device."},
+        {re:/^fsck\.(\w+)/, msg:(m)=>"Check/repair a "+m[1].toUpperCase()+" filesystem."},
+        {re:/^lv\w+$/, msg:()=> "LVM logical volume management command."},
+        {re:/^vg\w+$/, msg:()=> "LVM volume group management command."},
+        {re:/^pv\w+$/, msg:()=> "LVM physical volume management command."},
+        {re:/^e2\w+$/, msg:()=> "ext2/3/4 filesystem utility."},
+        {re:/^(yum|dnf)$/, msg:(m)=> (m[1]==="dnf"?"Modern RPM package manager for Fedora/RHEL.":"RPM-based package manager for RHEL/CentOS/Amazon Linux.")},
+        {re:/^(rpm)$/, msg:()=> "Install, query, verify, and manage RPM packages."},
+        {re:/^(apt|apt-get|apt-cache)$/, msg:(m)=> ({"apt":"APT high-level package manager.","apt-get":"Low-level APT operations.","apt-cache":"Query APT package metadata."})[m[1]]},
+        {re:/^iptables(?:-save|-restore)?$/, msg:()=> "Legacy packet filter/NAT rules (IPv4)."},
+        {re:/^ip6tables(?:-save|-restore)?$/, msg:()=> "Legacy packet filter rules (IPv6)."},
+        {re:/^nft$/, msg:()=> "Configure nftables firewall rules."},
+        {re:/^ssh-\w+$/, msg:()=> "OpenSSH utility (keys/agent/config)."},
+        {re:/^(ctr|crictl|nerdctl)$/, msg:()=> "Low-level container runtime tooling."},
+        {re:/^(helm|kustomize)$/, msg:(m)=> (m[1]==="helm"?"Kubernetes package manager (Charts).":"Kubernetes manifest customization.")},
+        {re:/^(aws|az|gcloud)$/, msg:(m)=> ({"aws":"AWS command-line interface.","az":"Azure command-line interface.","gcloud":"Google Cloud command-line interface."}[m[1]])},
+        {re:/^(terraform|ansible|packer|vault)$/, msg:(m)=> ({"terraform":"Infrastructure as Code (provisioning).","ansible":"Agentless automation/configuration.","packer":"Build machine images.","vault":"Secret management & encryption."}[m[1]])}
+      ];
+
+      function basename(p){ const last=(p||'').trim().split('/').filter(Boolean).pop(); return last||p; }
+      function extractBaseCommand(raw){
+        if(!raw) return '';
+        let s = raw.trim(); if(s.startsWith('sudo ')) s = s.slice(5);
+        let tok = s.split(/\s+/)[0]; tok = basename(tok);
+        return tok.toLowerCase().replace(/:$/, '');
+      }
+      function explain(cmd){
+        const base = extractBaseCommand(cmd);
+        if(!base){ return {title:null, text:'Type a command and press Run.'}; }
+        if (COMMAND_USECASE[base]) return {title: base, text: COMMAND_USECASE[base]};
+        for (const p of PATTERNS){ const m = base.match(p.re); if(m) return {title: base, text: (typeof p.msg==='function')? p.msg(m): p.msg}; }
+        return {title: base, text: 'Generic UNIX/Linux command or program. Use case depends on options; try its manual page.'};
+      }
+      function render(){
+        const out = explain(cmdInput.value);
+        if(!out.title){ cmdResult.innerHTML = '<div class="text-danger">'+out.text+'</div>'; return; }
+        cmdResult.innerHTML =
+          '<div><span class="badge">Command</span> <b>'+out.title+'</b></div>'+
+          '<div class="mt-2"><span class="badge">Use case</span> '+out.text+'</div>';
+      }
+      btnRun.addEventListener('click', render);
+      cmdInput.addEventListener('keydown', function(e){ if(e.key==='Enter'){ e.preventDefault(); render(); }});
+
+      // TOC intersection (unchanged)
+      var tocLinks = Array.prototype.slice.call(document.querySelectorAll('#linuxToc a'));
+      var targets = tocLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+      if('IntersectionObserver' in window){
+        var obs = new IntersectionObserver(function(entries){
+          entries.forEach(function(e){ if(e.isIntersecting){ tocLinks.forEach(function(a){ a.classList.toggle('active', a.getAttribute('href') === '#'+e.target.id); }); }});
+        }, {rootMargin:'-40% 0px -50% 0px'});
+        targets.forEach(function(t){ obs.observe(t); });
+      }
+      document.getElementById('linuxToc').addEventListener('click', function(e){
+        if(e.target.tagName === 'A'){
+          var id = e.target.getAttribute('href');
+          var el = document.querySelector(id);
+          if(el){ e.preventDefault(); el.scrollIntoView({behavior:'smooth', block:'start'}); el.classList.add('hit'); setTimeout(function(){el.classList.remove('hit');}, 1200); }
+        }
+      });
+    });
+    </script>
+    </div>
+    </body>
+    </html>
+    

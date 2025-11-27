@@ -1,0 +1,244 @@
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>SV Global - Cloud, Linux & AIML Course</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+        <style>
+            .navbar {
+                padding-top: 0.24rem !important;
+                padding-bottom: 0.24rem !important;
+            }
+            .navbar-nav .nav-link {
+                transition: transform 0.3s ease, color 0.3s ease;
+                font-size: 1.25rem;       /* nav links font size */
+            }
+            .navbar-nav .nav-link:hover {
+                transform: scale(1.1);
+                color: #f8d210 !important;
+            }
+            .navbar-brand {
+                font-weight: bold;
+                font-size: 1.792rem;      /* brand font size reduced by 20% */
+                background: linear-gradient(270deg, red, white, red);
+                background-size: 400% 100%;
+                background-clip: text;
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                animation: flow 5s linear infinite;
+            }
+            @keyframes flow {
+                0% { background-position: 0% 50%; }
+                100% { background-position: 100% 50%; }
+            }
+            .subject-card {
+                transition: transform 0.3s;
+                border-radius: 15px;
+                box-shadow: 0 0 15px rgba(0,0,0,0.2);
+                overflow: hidden;
+            }
+            .subject-card:hover {
+                transform: scale(1.05);
+            }
+            .subject-card img {
+                height: 200px;
+                object-fit: cover;
+            }
+            .login-card {
+                max-width: 500px;
+                margin: auto;
+                padding: 2rem;
+                box-shadow: 0 0 10px rgba(0,0,0,0.2);
+                border-radius: 15px;
+                background-color: #ffffff;
+            }
+            .carousel-item img {
+                height: 500px;
+                object-fit: cover;
+                border-radius: 10px;
+            }
+
+            
+        .navbar-toggler{
+            border-width: 2px;
+            margin-top: 5px;
+        }
+        .navbar-toggler:focus{
+           
+            box-shadow: none;
+            
+        }
+
+        @media (max-width: 991.98px) {
+            .navbar {
+                /* flex-direction: column; */
+                align-items: flex-start;
+                height: auto;
+                width: auto;
+            }
+
+
+            .navbar-collapse {
+                width: 100% !important;
+                margin-top: 0.5rem;
+            }
+
+            .navbar-nav {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            .navbar-nav .nav-link {
+                font-size: 1rem;
+                /* Slightly smaller on mobile */
+                padding: 0.5rem 0 !important;
+            }
+
+            .navbar-nav .nav-link:hover {
+                transform: scale(1.0);
+            }
+        }
+        
+         @media (min-width: 300px) and (max-width: 991.98px){
+            .navbar-nav .nav-link {
+            /* transition: transform 0.3s ease, color 0.3s ease; */
+            font-size: 1.8rem;
+            /* nav links font size */
+        }
+
+        .nav-item{
+            height: 75px;
+            padding-left: 20px;
+        }
+        }
+        </style>
+    </head>
+    <body class="bg-light">
+        <div style="background-color:#fff3f3; padding:8px;">
+          <marquee behavior="scroll" direction="left" scrollamount="6" style="color:red; font-weight:bold;">
+            Your viva results will be published soon on this website
+          </marquee>
+        </div>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-3">
+          <a class="navbar-brand" href="index.html">SV Global Services</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+              <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+              <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+              <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+            </ul>
+          </div>
+        </nav>
+        <div class="container mt-4">
+    <style>
+      :root{ --bg1:#0b1220; --bg2:#0f172a; --bg3:#111827; --brand:#7c3aed; --brand2:#06b6d4; --ring:#22d3ee; }
+      .aiml-hero{ border-radius:22px; overflow:hidden; color:#fff;
+        background: radial-gradient(1200px 600px at -10% -20%, rgba(124,58,237,.65), transparent 60%),
+                    radial-gradient(900px 500px at 110% 10%, rgba(6,182,212,.55), transparent 50%),
+                    linear-gradient(135deg, var(--bg1), var(--bg2) 45%, var(--bg3)); }
+      .glass{ background: rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.18); backdrop-filter: blur(10px); border-radius:16px; }
+      .headline-btn{ display:flex; align-items:center; gap:.6rem; padding:14px 14px; border-radius:14px; border:1px solid rgba(255,255,255,.18); background:rgb(59, 59, 59); color:#fff; text-align:left; width:100%; cursor:pointer; transition: transform .08s ease, box-shadow .25s ease, background .25s ease; }
+      .headline-btn:hover{ transform: translateY(-2px); box-shadow: 0 10px 30px rgba(34,211,238,.15); background:rgb(84, 84, 84); }
+      .headline-btn.active{ outline:2px solid var(--ring); box-shadow: 0 0 0 6px rgba(34,211,238,.15); }
+      .headline-grid{ display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:14px; }
+      .viewer{ position:relative; min-height:340px; border-radius:18px; background:linear-gradient(180deg, rgba(2,6,23,.35), rgba(2,6,23,.65)); border:1px solid rgba(255,255,255,.15); padding:22px; color:#e5e7eb; box-shadow: inset 0 1px 0 rgba(255,255,255,.06); }
+      .viewer .title{ font-weight:700; font-size:1.25rem; color:#fff; }
+      .fade-enter{ opacity:0; transform: translateY(6px); }
+      .fade-enter.fade-show{ opacity:1; transform: translateY(0); transition: all .28s ease; }
+      .icon-pill{ display:inline-flex; align-items:center; justify-content:center; width:38px; height:38px; border-radius:10px; background:linear-gradient(90deg,var(--brand),var(--brand2)); }
+      @media (prefers-color-scheme: light){ .headline-btn{ color:#0b1220; background:rgba(255,255,255,.8); } .viewer{ color:#111827; background:#ffffff; } }
+      
+    </style>
+
+    <div class="aiml-hero p-4 p-md-5 mb-4">
+      <div class="d-flex flex-wrap align-items-center justify-content-between gap-3">
+        <div>
+          <h1 class="fw-bold mb-1"><i class="fa fa-robot me-2"></i>AIML Study Hub</h1>
+          <div class="opacity-75">Click a headline to reveal rich content. Front-end = headlines, Back-end = detailed notes.</div>
+        </div>
+        <div class="glass p-2" style="min-width:260px;">
+          <div class="input-group">
+            <span class="input-group-text"><i class="fa fa-magnifying-glass"></i></span>
+            <input id="aimlSearch" class="form-control" placeholder="Search headings or content...">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <div class="headline-grid" id="headlineGrid"><!-- buttons injected here --></div>
+      </div>
+      <div class="col-lg-7">
+        <div class="viewer" id="aimlViewer">
+          <div class="title mb-2">Select a headline</div>
+          <div class="content opacity-75">Choose a topic from the left to view the study material here.</div>
+        </div>
+      </div>
+    </div>
+
+    <script id="aimlData" type="application/json">[{"icon": "fa-brain", "title": "Introduction to Artificial Intelligence (AI)", "body": "\n            <p><b>Artificial Intelligence (AI)</b> refers to the simulation of human intelligence in machines \u2014 learning, reasoning, language understanding, and decision-making.</p>\n            <ul>\n              <li><b>Narrow AI</b> (Weak AI): Single-task systems (chatbots, recommenders).</li>\n              <li><b>General AI</b> (Strong AI): Hypothetical human-level intelligence across tasks.</li>\n              <li><b>Superintelligent AI</b>: Future concept surpassing human intelligence.</li>\n            </ul>\n            <p>AI is reshaping technology, industry, and society at large.</p>\n            "}, {"icon": "fa-gear", "title": "Introduction to Machine Learning (ML)", "body": "\n            <p><b>Machine Learning</b> is a subset of AI enabling systems to learn from data and improve without explicit programming.</p>\n            <ul>\n              <li>Data-driven learning; improves with more data.</li>\n              <li>Used in recommendations, fraud detection, voice assistants, analytics.</li>\n            </ul>\n            <p><b>Types:</b></p>\n            <ul>\n              <li><b>Supervised</b> \u2013 labeled data \u2192 predictions.</li>\n              <li><b>Unsupervised</b> \u2013 patterns in unlabeled data (clustering/association).</li>\n              <li><b>Reinforcement</b> \u2013 trial & error via rewards/penalties.</li>\n            </ul>\n            <p><b>AI vs ML:</b> AI is the goal of intelligence; ML is one technique to achieve it.</p>\n            "}, {"icon": "fa-database", "title": "Data and Data Feeds in AI", "body": "\n            <p>Data is the <b>fuel</b> of AI. Models rely on large, high\u2011quality, unbiased datasets for training, fine\u2011tuning, and deployment.</p>\n            <ul>\n              <li><b>Types:</b> Text, Images, Audio, Video, Sensor/IoT.</li>\n              <li><b>Generative AI feeds:</b> continuous updates; RLHF to refine; cloud pipelines for real-time streaming.</li>\n            </ul>\n            "}, {"icon": "fa-sitemap", "title": "Types of AI", "body": "\n            <ol>\n              <li><b>Reactive Machines</b> \u2013 respond to current inputs (e.g., Deep Blue).</li>\n              <li><b>Limited Memory</b> \u2013 learn from past (e.g., self-driving perception).</li>\n              <li><b>Theory of Mind</b> \u2013 future: understands emotions/intents.</li>\n              <li><b>AGI</b> \u2013 human-like intelligence across domains.</li>\n              <li><b>Generative AI</b> \u2013 creates text/images/music (e.g., ChatGPT, DALL\u00b7E).</li>\n              <li><b>Superintelligence</b> \u2013 beyond human capability (theoretical).</li>\n            </ol>\n            "}, {"icon": "fa-microchip", "title": "Processors and Technologies Powering AI", "body": "\n            <ul>\n              <li><b>CPU</b> \u2013 general purpose; slower for deep learning.</li>\n              <li><b>GPU</b> \u2013 massive parallelism; standard for training.</li>\n              <li><b>TPU</b> \u2013 Google\u2019s AI\u2011optimized ASIC.</li>\n              <li><b>NPU</b> \u2013 neural accelerators on devices/edge.</li>\n              <li><b>Quantum</b> \u2013 future potential for intractable problems.</li>\n            </ul>\n            "}, {"icon": "fa-server", "title": "Data Centers and AI Infrastructure", "body": "\n            <ul>\n              <li>GPU/TPU clusters at hyperscale.</li>\n              <li>Distributed data (Hadoop, Spark) + high\u2011speed fabrics.</li>\n              <li>Energy\u2011efficient cooling and capacity planning.</li>\n              <li>Cloud: AWS, GCP, Azure; NVIDIA DGX for turnkey AI.</li>\n            </ul>\n            "}, {"icon": "fa-industry", "title": "AI in Various Fields and Sectors", "body": "\n            <ul>\n              <li><b>Healthcare</b>: diagnosis, drug discovery, monitoring.</li>\n              <li><b>Finance</b>: fraud detection, algotrading, CX.</li>\n              <li><b>Education</b>: personalization, grading, tutors.</li>\n              <li><b>Manufacturing</b>: robotics, predictive maintenance.</li>\n              <li><b>Agriculture</b>: smart irrigation, crop analytics.</li>\n              <li><b>Transport</b>: autonomy, logistics, traffic.</li>\n              <li><b>Cybersecurity</b>: threat detection & response.</li>\n              <li><b>Entertainment</b>: recommendations, generative media.</li>\n            </ul>\n            "}, {"icon": "fa-code", "title": "AI in Software Development and Automation", "body": "\n            <ul>\n              <li><b>Code generation</b> (Copilot, etc.).</li>\n              <li><b>Testing & debugging</b> with AI suggestions.</li>\n              <li><b>DevOps automation</b> for CI/CD & monitoring.</li>\n              <li><b>Natural language \u2192 code</b> transformations.</li>\n            </ul>\n            "}, {"icon": "fa-robot", "title": "AI Agents", "body": "\n            <p>Autonomous systems that perceive, decide, and act to achieve goals.</p>\n            <ul>\n              <li><b>Simple Reflex</b> \u2013 react to current state.</li>\n              <li><b>Model\u2011Based</b> \u2013 maintain internal state.</li>\n              <li><b>Goal\u2011Based</b> \u2013 plan toward outcomes.</li>\n              <li><b>Learning Agents</b> \u2013 improve over time.</li>\n            </ul>\n            <p>Examples: chatbots, trading bots, personal assistants, robots.</p>\n            "}, {"icon": "fa-globe", "title": "AI for Website Development and Coding", "body": "\n            <ul>\n              <li>AI website builders (e.g., Wix ADI).</li>\n              <li>AI IDE assists: refactors & suggestions.</li>\n              <li>Content generation for blogs & media.</li>\n              <li>Testing/security automation; personalization.</li>\n            </ul>\n            "}, {"icon": "fa-toolbox", "title": "Major AI Tools in the Market", "body": "\n            <ul>\n              <li><b>Conversational:</b> ChatGPT, Google Gemini</li>\n              <li><b>Images:</b> MidJourney, Stable Diffusion, DALL\u00b7E</li>\n              <li><b>Video:</b> Synthesia</li>\n              <li><b>Slides:</b> Gamma</li>\n              <li><b>Marketing:</b> Jasper, Copy.ai</li>\n              <li><b>Dev:</b> GitHub Copilot</li>\n              <li><b>Productivity:</b> Notion AI</li>\n              <li><b>Audio/Video editing:</b> Descript</li>\n            </ul>\n            "}]</script>
+    <script>
+      const data = JSON.parse(document.getElementById('aimlData').textContent);
+      const grid = document.getElementById('headlineGrid');
+      const viewer = document.getElementById('aimlViewer');
+      const titleEl = viewer.querySelector('.title');
+      const bodyEl = viewer.querySelector('.content');
+
+      const iconFor = (ic) => `<span class="icon-pill"><i class="fa ${ic}"></i></span>`;
+
+      function renderButtons(list){
+        grid.innerHTML = '';
+        list.forEach((sec, idx) => {
+          const btn = document.createElement('button');
+          btn.className = 'headline-btn';
+          btn.setAttribute('data-index', idx);
+          btn.innerHTML = `${iconFor(sec.icon)}<span>${sec.title}</span>`;
+          btn.addEventListener('click', () => selectSection(idx));
+          grid.appendChild(btn);
+        });
+      }
+
+      function selectSection(i){
+        // active state
+        grid.querySelectorAll('.headline-btn').forEach(b => b.classList.remove('active'));
+        const current = grid.querySelector(`.headline-btn[data-index="${i}"]`);
+        if (current) current.classList.add('active');
+
+        // content swap with subtle fade
+        titleEl.classList.add('fade-enter');
+        bodyEl.classList.add('fade-enter');
+        setTimeout(() => {
+          titleEl.innerHTML = data[i].title;
+          bodyEl.innerHTML = data[i].body;
+          titleEl.classList.add('fade-show');
+          bodyEl.classList.add('fade-show');
+          setTimeout(() => { titleEl.classList.remove('fade-enter','fade-show'); bodyEl.classList.remove('fade-enter','fade-show'); }, 320);
+        }, 30);
+      }
+
+      // Search across titles and body text
+      const input = document.getElementById('aimlSearch');
+      input.addEventListener('input', () => {
+        const q = (input.value || '').toLowerCase();
+        const filtered = data.filter(sec => (sec.title + ' ' + sec.body.replace(/<[^>]+>/g,'')).toLowerCase().includes(q));
+        renderButtons(filtered);
+      });
+
+      // initial
+      renderButtons(data);
+      // auto-select the first topic for quick start
+      if (data.length) selectSection(0);
+    </script>
+    </div>
+    </body>
+    </html>
+    

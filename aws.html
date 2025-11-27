@@ -1,0 +1,544 @@
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>SV Global - Cloud, Linux & AIML Course</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+        <link rel="stylesheet" href="./styles.css">
+        <style>
+            .navbar {
+                padding-top: 0.24rem !important;
+                padding-bottom: 0.24rem !important;
+            }
+            .navbar-nav .nav-link {
+                transition: transform 0.3s ease, color 0.3s ease;
+                font-size: 1.25rem;       /* nav links font size */
+            }
+            .navbar-nav .nav-link:hover {
+                transform: scale(1.1);
+                color: #f8d210 !important;
+            }
+            .navbar-brand {
+                font-weight: bold;
+                font-size: 1.792rem;      /* brand font size reduced by 20% */
+                background: linear-gradient(270deg, red, white, red);
+                background-size: 400% 100%;
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                animation: flow 5s linear infinite;
+            }
+            @keyframes flow {
+                0% { background-position: 0% 50%; }
+                100% { background-position: 100% 50%; }
+            }
+            .subject-card {
+                transition: transform 0.3s;
+                border-radius: 15px;
+                box-shadow: 0 0 15px rgba(0,0,0,0.2);
+                overflow: hidden;
+            }
+            .subject-card:hover {
+                transform: scale(1.05);
+            }
+            .subject-card img {
+                height: 200px;
+                object-fit: cover;
+            }
+            .login-card {
+                max-width: 500px;
+                margin: auto;
+                padding: 2rem;
+                box-shadow: 0 0 10px rgba(0,0,0,0.2);
+                border-radius: 15px;
+                background-color: #ffffff;
+            }
+            .carousel-item img {
+                height: 500px;
+                object-fit: cover;
+                border-radius: 10px;
+            }
+
+            
+        .navbar-toggler{
+            border-width: 2px;
+            margin-top: 5px;
+        }
+        .navbar-toggler:focus{
+           
+            box-shadow: none;
+            
+        }
+
+        @media (max-width: 991.98px) {
+            .navbar {
+                /* flex-direction: column; */
+                align-items: flex-start;
+                height: auto;
+                width: auto;
+            }
+
+
+
+            .navbar-collapse {
+                width: 100% !important;
+                margin-top: 0.5rem;
+            }
+
+            .navbar-nav {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            .navbar-nav .nav-link {
+                font-size: 1rem;
+                /* Slightly smaller on mobile */
+                padding: 0.5rem 0 !important;
+            }
+
+            .navbar-nav .nav-link:hover {
+                transform: scale(1.0);
+            }
+        }
+        
+         @media (min-width: 300px) and (max-width: 991.98px){
+            .navbar-nav .nav-link {
+            /* transition: transform 0.3s ease, color 0.3s ease; */
+            font-size: 1.8rem;
+            /* nav links font size */
+        }
+
+        .nav-item{
+            height: 75px;
+            padding-left: 20px;
+        }
+        }
+        </style>
+    </head>
+    <body class="bg-light">
+        <div style="background-color:#fff3f3; padding:8px;">
+          <marquee behavior="scroll" direction="left" scrollamount="6" style="color:red; font-weight:bold;">
+            Your viva results will be published soon on this website
+          </marquee>
+        </div>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-3">
+          <a class="navbar-brand" href="index.html">SV Global Services</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+              <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+              <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+              <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+            </ul>
+          </div>
+        </nav>
+        <div class="container mt-4">
+    <style>
+      :root {
+        --brand: #0ea5e9;
+        --brand-2: #22c55e;
+        --hero1: #0b1220;
+        --hero2: #0f172a;
+        --hero3: #082f49;
+      }
+      .aws-hero {
+        border-radius: 18px; overflow:hidden; color:#fff;
+        background: radial-gradient(1200px 600px at 10% -20%, #1d4ed8 0%, transparent 60%),
+                    radial-gradient(900px 500px at 110% 10%, #0ea5e9 0%, transparent 50%),
+                    linear-gradient(135deg, var(--hero1), var(--hero2) 45%, var(--hero3));
+      }
+      .glass {
+        background: rgba(255,255,255,0.05);
+        border: 1px solid rgba(255,255,255,0.12);
+        border-radius: 14px; backdrop-filter: blur(8px);
+      }
+      .topic-card {
+        border-radius: 14px; overflow:hidden;
+        border: 1px solid rgba(0,0,0,.08); box-shadow: 0 10px 30px rgba(2,6,23,.08);
+      }
+      .topic-card .card-header {
+        background: linear-gradient(90deg, var(--brand), var(--brand-2)); color:#fff; font-weight:600;
+      }
+      .toc { position: sticky; top: 84px; }
+      .toc .list-group-item { border:none; padding:.5rem .75rem; border-radius:10px; }
+      .toc .list-group-item.active { background: var(--brand); color:#fff; font-weight:600; }
+      .search-input::placeholder { opacity:.7; }
+      .btn-go { border-color: rgba(255,255,255,.25); color:#fff; }
+      .btn-go:hover { opacity:.9; }
+      /* Accordion hover cue */
+      .hoverable { cursor: pointer; transition: background .15s ease, color .15s ease, transform .08s ease; }
+      .hoverable:hover { background:#cffafe; color:#0b3b6f; }
+      /* Flash highlight when navigated */
+      .flash { animation: flash 1.6s ease 1; }
+      @keyframes flash {
+        0% { box-shadow: 0 0 0 0 rgba(14,165,233,.0); }
+        15% { box-shadow: 0 0 0 6px rgba(14,165,233,.35); }
+        100% { box-shadow: 0 0 0 0 rgba(14,165,233,.0); }
+      }
+      @media (prefers-color-scheme: dark) {
+        body { background:#0b1220; color:#e2e8f0; }
+        .card { background:#0f172a; color:#e2e8f0; }
+      }
+      
+    </style>
+
+    <div class="aws-hero p-4 p-md-5 mb-4">
+      <h1 class="display-6 fw-bold mb-2">AWS Study Hub</h1>
+      <p class="mb-3">Cloud basics → core AWS services → DevOps & observability. All content served from backend.</p>
+      <div class="glass p-3">
+        <form id="searchForm" class="d-flex gap-2 flex-wrap" onsubmit="return false;">
+          <input id="qSearch" class="form-control search-input" placeholder="Search topics (e.g., Lambda, VPC, RDS, IAM, S3, Auto Scaling)">
+          <button id="btnGo" class="btn btn-go btn-dark" type="button">Go</button>
+        </form>
+        <small class="text-light opacity-75">Enter a term and press <b>Enter</b> or click <b>Go</b> to jump to the best match.</small>
+      </div>
+    </div>
+
+    <div class="row">
+      <aside class="col-lg-3 mb-4">
+        <div class="toc">
+          <div class="list-group">
+            <a class="list-group-item active" href="aws.html#intro">Introduction</a>
+            <a class="list-group-item" href="aws.html#models">Deployment Models</a>
+            <a class="list-group-item" href="aws.html#services">Service Models</a>
+            <a class="list-group-item" href="aws.html#iam">IAM</a>
+            <a class="list-group-item" href="aws.html#compute">Compute</a>
+            <a class="list-group-item" href="aws.html#storage">Storage</a>
+            <a class="list-group-item" href="aws.html#network">Networking & CDN</a>
+            <a class="list-group-item" href="aws.html#observability">Observability</a>
+            <a class="list-group-item" href="aws.html#devops">DevOps & IaC</a>
+            <a class="list-group-item" href="aws.html#data">Databases & Messaging</a>
+            <a class="list-group-item" href="aws.html#amazonq">Amazon Q</a>
+          </div>
+        </div>
+      </aside>
+
+      <section class="col-lg-9">
+        <div id="intro" class="card topic-card mb-4">
+          <div class="card-header"><i class="fa fa-cloud me-2"></i>Introduction to Cloud Computing</div>
+          <div class="card-body">
+    
+    Cloud computing delivers compute, storage, databases, networking, analytics and ML over the internet
+    with pay-as-you-go pricing. Think utility: instead of building a power plant, you connect to the grid.
+    <br><br>
+    <b>NIST 5</b> define cloud’s essence:
+    <ul class="mb-2">
+      <li><b>On-Demand Self-Service</b> – provision without human intervention.</li>
+      <li><b>Broad Network Access</b> – reachable over standard networks & clients.</li>
+      <li><b>Resource Pooling</b> – multi-tenant, location abstraction, dynamic allocation.</li>
+      <li><b>Rapid Elasticity</b> – scale up/down quickly; seemingly unlimited capacity.</li>
+      <li><b>Measured Service</b> – usage metered, billed, and optimized.</li>
+    </ul>
+    <b>Why it matters:</b> shifts CapEx→OpEx, accelerates delivery, enables global reach, improves resilience, and lets teams focus on business value.
+    
+          </div>
+        </div>
+
+        <div id="models" class="card topic-card mb-4">
+          <div class="card-header"><i class="fa fa-earth-asia me-2"></i>Cloud Deployment Models</div>
+          <div class="card-body">
+    <div class="accordion" id="accModels"><div class="accordion-item">  <h2 class="accordion-header" id="accModels-sec1-h">    <button class="accordion-button hoverable" type="button" data-bs-toggle="collapse" data-bs-target="#accModels-sec1" data-keywords="public cloud">Public Cloud</button>  </h2>  <div id="accModels-sec1" class="accordion-collapse collapse show" data-bs-parent="#accModels">    <div class="accordion-body">
+            Shared, hyperscale infrastructure (AWS/Azure/GCP). Fastest time-to-value, global regions, widest service catalog.
+            <ul>
+              <li><b>Best for:</b> web/mobile backends, analytics, ML/AI, event-driven apps.</li>
+              <li><b>Trade-offs:</b> limited low-level control vs. private/hybrid, data residency planning.</li>
+            </ul>
+        </div>  </div></div><div class="accordion-item">  <h2 class="accordion-header" id="accModels-sec2-h">    <button class="accordion-button collapsed hoverable" type="button" data-bs-toggle="collapse" data-bs-target="#accModels-sec2" data-keywords="private cloud">Private Cloud</button>  </h2>  <div id="accModels-sec2" class="accordion-collapse collapse " data-bs-parent="#accModels">    <div class="accordion-body">
+            Dedicated to a single organization (on-prem or hosted). Highest control and compliance alignment.
+            <ul>
+              <li><b>Best for:</b> regulated workloads, strict sovereignty, legacy systems.</li>
+              <li><b>Trade-offs:</b> higher cost/ops burden, slower elasticity.</li>
+            </ul>
+        </div>  </div></div><div class="accordion-item">  <h2 class="accordion-header" id="accModels-sec3-h">    <button class="accordion-button collapsed hoverable" type="button" data-bs-toggle="collapse" data-bs-target="#accModels-sec3" data-keywords="hybrid cloud">Hybrid Cloud</button>  </h2>  <div id="accModels-sec3" class="accordion-collapse collapse " data-bs-parent="#accModels">    <div class="accordion-body">
+            Connects private + public. Place sensitive systems privately, burst/innovate publicly.
+            <ul>
+              <li><b>Patterns:</b> cloud bursting, DR to cloud, data gravity approaches.</li>
+              <li><b>Needs:</b> strong networking, identity, observability, and governance.</li>
+            </ul>
+        </div>  </div></div><div class="accordion-item">  <h2 class="accordion-header" id="accModels-sec4-h">    <button class="accordion-button collapsed hoverable" type="button" data-bs-toggle="collapse" data-bs-target="#accModels-sec4" data-keywords="multi-cloud">Multi-Cloud</button>  </h2>  <div id="accModels-sec4" class="accordion-collapse collapse " data-bs-parent="#accModels">    <div class="accordion-body">
+            Use multiple providers to avoid lock-in and pick best-of services.
+            <ul>
+              <li><b>Pros:</b> negotiating power, redundancy.</li>
+              <li><b>Cons:</b> duplicated skills/tooling, higher complexity; standardize with IaC and platforms.</li>
+            </ul>
+        </div>  </div></div></div>
+          </div>
+        </div>
+
+        <div id="services" class="card topic-card mb-4">
+          <div class="card-header"><i class="fa fa-layer-group me-2"></i>Cloud Service Models</div>
+          <div class="card-body">
+    <div class="accordion" id="accSvc"><div class="accordion-item">  <h2 class="accordion-header" id="accSvc-sec1-h">    <button class="accordion-button hoverable" type="button" data-bs-toggle="collapse" data-bs-target="#accSvc-sec1" data-keywords="iaas (infrastructure as a service)">IaaS (Infrastructure as a Service)</button>  </h2>  <div id="accSvc-sec1" class="accordion-collapse collapse show" data-bs-parent="#accSvc">    <div class="accordion-body">
+            You manage OS→App; provider manages HW/virtualization/network.
+            <ul>
+              <li><b>Services:</b> EC2, EBS, VPC, NAT, ELB.</li>
+              <li><b>Use:</b> lift-and-shift, custom stacks, low-level tuning, specialized OS/runtime.</li>
+            </ul>
+        </div>  </div></div><div class="accordion-item">  <h2 class="accordion-header" id="accSvc-sec2-h">    <button class="accordion-button collapsed hoverable" type="button" data-bs-toggle="collapse" data-bs-target="#accSvc-sec2" data-keywords="paas (platform as a service)">PaaS (Platform as a Service)</button>  </h2>  <div id="accSvc-sec2" class="accordion-collapse collapse " data-bs-parent="#accSvc">    <div class="accordion-body">
+            You focus on code; platform handles OS/runtime/scaling/patching.
+            <ul>
+              <li><b>Services:</b> Elastic Beanstalk, App Runner.</li>
+              <li><b>Use:</b> rapid delivery for web APIs with guardrails.</li>
+            </ul>
+        </div>  </div></div><div class="accordion-item">  <h2 class="accordion-header" id="accSvc-sec3-h">    <button class="accordion-button collapsed hoverable" type="button" data-bs-toggle="collapse" data-bs-target="#accSvc-sec3" data-keywords="saas (software as a service)">SaaS (Software as a Service)</button>  </h2>  <div id="accSvc-sec3" class="accordion-collapse collapse " data-bs-parent="#accSvc">    <div class="accordion-body">
+            Ready-to-use apps delivered over the internet.
+            <ul>
+              <li><b>Examples:</b> Gmail, O365, Salesforce.</li>
+              <li><b>Use:</b> productivity, CRM, collaboration, billing, etc.</li>
+            </ul>
+        </div>  </div></div><div class="accordion-item">  <h2 class="accordion-header" id="accSvc-sec4-h">    <button class="accordion-button collapsed hoverable" type="button" data-bs-toggle="collapse" data-bs-target="#accSvc-sec4" data-keywords="faas / serverless">FaaS / Serverless</button>  </h2>  <div id="accSvc-sec4" class="accordion-collapse collapse " data-bs-parent="#accSvc">    <div class="accordion-body">
+            Deploy functions; pay per execution; automatic scaling; no servers to manage.
+            <ul>
+              <li><b>Services:</b> AWS Lambda (+ API Gateway, EventBridge, SQS/SNS).</li>
+              <li><b>Use:</b> ETL, backend APIs, event processing, automation.</li>
+            </ul>
+        </div>  </div></div></div>
+          </div>
+        </div>
+
+        <div id="iam" class="card topic-card mb-4">
+          <div class="card-header"><i class="fa fa-lock me-2"></i>AWS Identity & Access Management (IAM)</div>
+          <div class="card-body">
+    
+    <b>IAM</b> governs <i>who</i> can do <i>what</i> on <i>which</i> resources.
+    <ul>
+      <li><b>Core:</b> Users, Groups, Roles, Policies (JSON). Default deny; explicit deny wins.</li>
+      <li><b>Auth:</b> passwords, access keys, MFA; SSO via IAM Identity Center.</li>
+      <li><b>Temp creds:</b> STS for short-lived credentials; instance/task roles (EC2/ECS/Lambda).</li>
+      <li><b>Governance:</b> Permission Boundaries, Organizations + SCPs, Access Analyzer.</li>
+      <li><b>Best practices:</b> MFA everywhere, least privilege, key rotation, CloudTrail auditing.</li>
+    </ul>
+    
+          </div>
+        </div>
+
+        <div id="compute" class="card topic-card mb-4">
+          <div class="card-header"><i class="fa fa-server me-2"></i>Compute Services</div>
+          <div class="card-body">
+    <div class="accordion" id="accCompute"><div class="accordion-item">  <h2 class="accordion-header" id="accCompute-sec1-h">    <button class="accordion-button hoverable" type="button" data-bs-toggle="collapse" data-bs-target="#accCompute-sec1" data-keywords="amazon ec2">Amazon EC2</button>  </h2>  <div id="accCompute-sec1" class="accordion-collapse collapse show" data-bs-parent="#accCompute">    <div class="accordion-body">
+            Virtual machines with dozens of instance families (general, compute/memory optimized, storage, GPUs).
+            <ul>
+              <li><b>Storage:</b> EBS (block), Instance Store (ephemeral).</li>
+              <li><b>Resilience:</b> Auto Scaling Groups + ELB; Multi-AZ design.</li>
+              <li><b>Cost:</b> On-Demand, Savings Plans/Reserved, Spot for interruption-tolerant jobs.</li>
+              <li><b>Patterns:</b> blue/green, immutable AMIs, golden images, userdata bootstrapping.</li>
+            </ul>
+        </div>  </div></div><div class="accordion-item">  <h2 class="accordion-header" id="accCompute-sec2-h">    <button class="accordion-button collapsed hoverable" type="button" data-bs-toggle="collapse" data-bs-target="#accCompute-sec2" data-keywords="aws lambda (serverless)">AWS Lambda (Serverless)</button>  </h2>  <div id="accCompute-sec2" class="accordion-collapse collapse " data-bs-parent="#accCompute">    <div class="accordion-body">
+            Run code on events; scales to zero; pay for ms and memory used.
+            <ul>
+              <li><b>Triggers:</b> API Gateway, S3, DynamoDB Streams, EventBridge, SQS, IoT.</li>
+              <li><b>Ops:</b> concurrency limits, cold starts, provisioned concurrency for latency SLA.</li>
+              <li><b>Obs:</b> CloudWatch Logs/Metrics, X-Ray tracing. Layers for shared libs.</li>
+            </ul>
+        </div>  </div></div><div class="accordion-item">  <h2 class="accordion-header" id="accCompute-sec3-h">    <button class="accordion-button collapsed hoverable" type="button" data-bs-toggle="collapse" data-bs-target="#accCompute-sec3" data-keywords="containers: eks + fargate">Containers: EKS + Fargate</button>  </h2>  <div id="accCompute-sec3" class="accordion-collapse collapse " data-bs-parent="#accCompute">    <div class="accordion-body">
+            Managed Kubernetes control plane (EKS); run nodes on EC2 or serverless with Fargate.
+            <ul>
+              <li><b>Ingress:</b> ALB Ingress Controller; service mesh (App Mesh/Istio) optional.</li>
+              <li><b>Security:</b> IRSA (IAM Roles for Service Accounts), policy-as-code (OPA/Gatekeeper).</li>
+              <li><b>Supply chain:</b> ECR registry, image scanning, SBOMs.</li>
+            </ul>
+        </div>  </div></div><div class="accordion-item">  <h2 class="accordion-header" id="accCompute-sec4-h">    <button class="accordion-button collapsed hoverable" type="button" data-bs-toggle="collapse" data-bs-target="#accCompute-sec4" data-keywords="elastic beanstalk · app runner · batch · lightsail">Elastic Beanstalk · App Runner · Batch · Lightsail</button>  </h2>  <div id="accCompute-sec4" class="accordion-collapse collapse " data-bs-parent="#accCompute">    <div class="accordion-body">
+            Higher-level runtimes for web apps (Beanstalk/App Runner), batch workloads (AWS Batch), and simplified VPS (Lightsail).
+        </div>  </div></div></div>
+          </div>
+        </div>
+
+        <div id="storage" class="card topic-card mb-4">
+          <div class="card-header"><i class="fa fa-database me-2"></i>Storage Services</div>
+          <div class="card-body">
+    <div class="accordion" id="accStorage"><div class="accordion-item">  <h2 class="accordion-header" id="accStorage-sec1-h">    <button class="accordion-button hoverable" type="button" data-bs-toggle="collapse" data-bs-target="#accStorage-sec1" data-keywords="amazon s3 (object storage)">Amazon S3 (Object Storage)</button>  </h2>  <div id="accStorage-sec1" class="accordion-collapse collapse show" data-bs-parent="#accStorage">    <div class="accordion-body">
+            11x9 durability; buckets + objects; global scale.
+            <ul>
+              <li><b>Classes:</b> Standard, Intelligent-Tiering, Standard-IA, One Zone-IA, Glacier/Deep Archive.</li>
+              <li><b>Features:</b> Versioning, Lifecycle, Replication (CRR/SRR), Event notifications.</li>
+              <li><b>Security:</b> Block Public Access, bucket policies, SSE-S3/KMS, VPC endpoints.</li>
+              <li><b>Use:</b> data lakes, static websites, backups, media distribution.</li>
+            </ul>
+        </div>  </div></div><div class="accordion-item">  <h2 class="accordion-header" id="accStorage-sec2-h">    <button class="accordion-button collapsed hoverable" type="button" data-bs-toggle="collapse" data-bs-target="#accStorage-sec2" data-keywords="amazon ebs (block)">Amazon EBS (Block)</button>  </h2>  <div id="accStorage-sec2" class="accordion-collapse collapse " data-bs-parent="#accStorage">    <div class="accordion-body">
+            Persistent block volumes for EC2.
+            <ul>
+              <li><b>Types:</b> gp3 (balanced), io2 (IOPS), st1/sc1 (throughput HDD).</li>
+              <li><b>Ops:</b> snapshots (incremental), live resize, KMS encryption, multi-attach (io1/io2).</li>
+            </ul>
+        </div>  </div></div><div class="accordion-item">  <h2 class="accordion-header" id="accStorage-sec3-h">    <button class="accordion-button collapsed hoverable" type="button" data-bs-toggle="collapse" data-bs-target="#accStorage-sec3" data-keywords="amazon efs (file)">Amazon EFS (File)</button>  </h2>  <div id="accStorage-sec3" class="accordion-collapse collapse " data-bs-parent="#accStorage">    <div class="accordion-body">
+            Elastic, multi-AZ, POSIX file system shared across instances and container tasks.
+            <ul>
+              <li><b>Perf:</b> General Purpose vs. Max I/O; throughput modes; EFS-IA tier.</li>
+              <li><b>Use:</b> CMS, web farms, analytics, shared home dirs.</li>
+            </ul>
+        </div>  </div></div></div>
+          </div>
+        </div>
+
+        <div id="network" class="card topic-card mb-4">
+          <div class="card-header"><i class="fa fa-sitemap me-2"></i>Networking & Content Delivery</div>
+          <div class="card-body">
+    
+    <ul>
+      <li><b>VPC</b>: CIDR, subnets (public/private), route tables, Internet/NAT Gateways, SGs (stateful) & NACLs (stateless), VPC endpoints, Transit Gateway/Peering.</li>
+      <li><b>Load Balancing</b>: <b>ALB</b> (L7—path/host routing, WAF), <b>NLB</b> (L4—extreme performance), GWLB (service insertion).</li>
+      <li><b>Route 53</b>: DNS + health checks; routing (Latency, Geo, Weighted, Failover, Multi-value).</li>
+      <li><b>CloudFront</b>: CDN + edge security (Shield/WAF); signed URLs/cookies, OAC to protect S3.</li>
+      <li><b>Ref arch</b>: Route53 → CloudFront → ALB → private subnets (EC2/EKS); outbound via NAT; DB in isolated subnets.</li>
+    </ul>
+    
+          </div>
+        </div>
+
+        <div id="observability" class="card topic-card mb-4">
+          <div class="card-header"><i class="fa fa-eye me-2"></i>Management, Monitoring & Observability</div>
+          <div class="card-body">
+    
+    <ul>
+      <li><b>CloudTrail</b>: account/API audit; org trails; send to S3; query via Athena/OpenSearch.</li>
+      <li><b>CloudWatch</b>: metrics, alarms (SNS), Logs & Insights queries, dashboards; EventBridge for reactive automation.</li>
+      <li><b>X-Ray</b>: distributed tracing—latency breakdowns, service maps, cold starts, errors.</li>
+      <li><b>Practice</b>: golden signals (latency, traffic, errors, saturation), SLOs/SLIs, synthetic canaries.</li>
+    </ul>
+    
+          </div>
+        </div>
+
+        <div id="devops" class="card topic-card mb-4">
+          <div class="card-header"><i class="fa fa-code-branch me-2"></i>DevOps & Infrastructure as Code</div>
+          <div class="card-body">
+    
+    <ul>
+      <li><b>CI/CD</b>: CodePipeline + CodeBuild + CodeDeploy (blue/green, canary), artifacts in S3/ECR.</li>
+      <li><b>IaC</b>: CloudFormation/CDK for AWS-native; <b>Terraform</b> for multi-cloud (remote state, modules).</li>
+      <li><b>Automation</b>: AWS CLI & CloudShell; SSM for fleet mgmt, Parameter Store/Secrets Manager.</li>
+      <li><b>Patterns</b>: trunk-based dev, immutable infra, progressive delivery, policy-as-code.</li>
+    </ul>
+    
+          </div>
+        </div>
+
+        <div id="data" class="card topic-card mb-5">
+          <div class="card-header"><i class="fa fa-database me-2"></i>Databases & Messaging</div>
+          <div class="card-body">
+    <div class="accordion" id="accData"><div class="accordion-item">  <h2 class="accordion-header" id="accData-sec1-h">    <button class="accordion-button hoverable" type="button" data-bs-toggle="collapse" data-bs-target="#accData-sec1" data-keywords="relational: rds & aurora">Relational: RDS & Aurora</button>  </h2>  <div id="accData-sec1" class="accordion-collapse collapse show" data-bs-parent="#accData">    <div class="accordion-body">
+            <b>RDS</b> manages MySQL/Postgres/SQL Server/Oracle/MariaDB: backups, Multi-AZ, read replicas.
+            <br><b>Aurora</b> (MySQL/Postgres-compatible) adds cloud-native storage (up to 128 TB), high throughput, serverless v2 autoscaling, up to 15 replicas.
+        </div>  </div></div><div class="accordion-item">  <h2 class="accordion-header" id="accData-sec2-h">    <button class="accordion-button collapsed hoverable" type="button" data-bs-toggle="collapse" data-bs-target="#accData-sec2" data-keywords="nosql & messaging">NoSQL & Messaging</button>  </h2>  <div id="accData-sec2" class="accordion-collapse collapse " data-bs-parent="#accData">    <div class="accordion-body">
+            <b>DynamoDB</b>: single-digit ms at any scale; on-demand/provisioned, Streams for eventing, Global Tables for multi-region.
+            <br><b>SNS</b>: pub/sub to email, SMS, HTTP, SQS, Lambda; fan-out; event backbones.
+            <br><b>SQS</b>: decouple services with queues (std/FIFO); visibility timeout, DLQs.
+        </div>  </div></div></div>
+          </div>
+        </div>
+
+        <div id="amazonq" class="card topic-card mb-5">
+          <div class="card-header"><i class="fa fa-robot me-2"></i>Amazon Q – Generative AI in AWS</div>
+          <div class="card-body">
+    
+    Conversational assistant across AWS and enterprise data. Developer co-pilot (code, infra fixes, permissions),
+    business answers (search/summarize), and governance insights. Honors role-based access and data boundaries.
+    
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script>
+      // Sticky TOC highlight
+      const links = document.querySelectorAll('.toc a');
+      const ids = Array.from(links).map(a => a.getAttribute('href'));
+      const obs = new IntersectionObserver((entries) => {
+        entries.forEach(e => {
+          const id = '#' + e.target.id;
+          if (e.isIntersecting) {
+            links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === id));
+          }
+        });
+      }, { rootMargin:'0px 0px -70% 0px', threshold:0.1 });
+      ids.forEach(id => { const el = document.querySelector(id); if (el) obs.observe(el); });
+
+      // ---------- SEARCH → find best match, open/scroll/highlight ----------
+      function normalize(s){ return (s || '').toLowerCase(); }
+
+      function openAccordionAndScroll(targetEl){
+        // If target is inside a collapsed accordion, open it
+        const collapse = targetEl.closest('.accordion-collapse');
+        if (collapse && !collapse.classList.contains('show')) {
+          const acc = new bootstrap.Collapse(collapse, { toggle: true });
+        }
+        // If target is a header button, ensure its collapse is open too
+        if (targetEl.classList.contains('accordion-button')) {
+          const sel = targetEl.getAttribute('data-bs-target');
+          if (sel) {
+            const body = document.querySelector(sel);
+            if (body && !body.classList.contains('show')) {
+              new bootstrap.Collapse(body, { toggle: true });
+            }
+          }
+        }
+        // Scroll and flash
+        targetEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        targetEl.classList.remove('flash');
+        void targetEl.offsetWidth; // reflow to restart animation
+        targetEl.classList.add('flash');
+      }
+
+      function findBestMatch(term){
+        if (!term) return null;
+        const t = normalize(term);
+
+        // 1) try accordion buttons first (titles)
+        const buttons = Array.from(document.querySelectorAll('.accordion-button'));
+        let best = buttons.find(b => normalize(b.textContent).includes(t));
+
+        // 2) search section headers
+        if (!best) {
+          const headers = Array.from(document.querySelectorAll('.card-header'));
+          best = headers.find(h => normalize(h.textContent).includes(t));
+        }
+
+        // 3) fallback: any text in accordion bodies
+        if (!best) {
+          const bodies = Array.from(document.querySelectorAll('.accordion-body'));
+          const hit = bodies.find(b => normalize(b.innerText).includes(t));
+          if (hit) best = hit.closest('.accordion-item')?.querySelector('.accordion-button') || hit;
+        }
+        return best || null;
+      }
+
+      const input = document.getElementById('qSearch');
+      const btnGo = document.getElementById('btnGo');
+
+      function handleSearch(){
+        const term = input.value.trim();
+        const match = findBestMatch(term);
+        if (match) {
+          openAccordionAndScroll(match);
+        } else {
+          // brief shake if not found
+          input.classList.add('is-invalid');
+          setTimeout(() => input.classList.remove('is-invalid'), 600);
+        }
+      }
+
+      btnGo.addEventListener('click', handleSearch);
+      input.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') { e.preventDefault(); handleSearch(); }
+      });
+
+      // ---------- Hover cue only where there is content ----------
+      // (All items have content, but we keep this for clarity and future dynamic checks)
+      document.querySelectorAll('.accordion-item').forEach(item => {
+        const btn = item.querySelector('.accordion-button');
+        const body = item.querySelector('.accordion-body');
+        if (btn && body && body.innerHTML.trim().length > 0) {
+          btn.classList.add('hoverable');
+        }
+      });
+    </script>
+    </div>
+    </body>
+    </html>
+    
